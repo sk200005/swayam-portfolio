@@ -186,23 +186,12 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
           always building
         </p>
       </div>
-      <div class="panel" style="padding: 32px 24px; text-align: center; overflow-x: auto;">
-        <div class="panel-top" style="margin-bottom: 24px; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
-          <div style="display: flex; align-items: center; gap: 12px; flex-wrap: wrap;">
-            <span>github.com/sk200005</span>
-            <span id="gh-total-contributions" style="display:none; padding: 4px 10px; font-size: 13px; font-weight: 600; background: var(--surface); border: 1.5px solid var(--line); border-radius: 999px; color: var(--mint); white-space: nowrap; flex-shrink: 0;"></span>
-          </div>
-          <a href="https://github.com/sk200005/" target="_blank" rel="noopener" class="btn btn-ghost" style="height:32px;font-size:14px;padding:0 12px; white-space: nowrap; flex-shrink: 0;">View Profile</a>
-        </div>
-        <div id="github-heatmap-container" style="width: 100%; min-width: 700px; margin: 0 auto; display: flex; justify-content: center; align-items: center; min-height: 120px;">
-          <span style="color: var(--slate); font-size: 14px;">Loading heatmap...</span>
-        </div>
-      </div>
+      <div id="github-profile"></div>
     </div>
   </section>
 
   <!-- LEETCODE HEATMAP -->
-  <section class="sec" id="leetcode-section" style="padding-top:40px">
+  <section class="sec" id="leetcode-section">
     <div class="wrap">
       <div class="sec-head">
         <h2 class="h2">LeetCode Activity</h2>
@@ -211,16 +200,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
           always grinding
         </p>
       </div>
-      <div class="panel" style="padding: 32px 24px; text-align: center; overflow-x: auto;">
-        <div class="panel-top" style="margin-bottom: 20px; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
-          <span id="lc-stats-line" style="word-break: break-all;">leetcode.com/u/Swayam2026</span>
-          <a href="https://leetcode.com/u/Swayam2026/" target="_blank" rel="noopener" class="btn btn-ghost" style="height:32px;font-size:14px;padding:0 12px; white-space: nowrap; flex-shrink: 0;">View Profile</a>
-        </div>
-        <div id="lc-solved-badges" style="display:none; justify-content:center; gap:16px; flex-wrap:wrap; margin-bottom:20px;"></div>
-        <div id="lc-heatmap-container" style="width: 100%; min-width: 700px; margin: 0 auto; display: flex; justify-content: center; align-items: center; min-height: 140px;">
-          <span style="color: var(--fg-soft); font-size: 14px;">Loading heatmap&hellip;</span>
-        </div>
-      </div>
+      <div id="leetcode-profile"></div>
     </div>
   </section>
 

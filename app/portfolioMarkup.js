@@ -220,7 +220,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
         <div class="tk-row"><span class="tk-label">Backend</span><span class="sticker k-back">Node.js</span><span class="sticker k-back">FastAPI</span><span class="sticker k-back">REST APIs</span> <span class="sticker k-back">BullMQ</span></div>
         <div class="tk-row"><span class="tk-label">Database</span><span class="sticker k-db">PostgreSQL</span><span class="sticker k-db">MongoDB</span><span class="sticker k-db">Redis</span><span class="sticker k-db"> pgVector</span></div>
         <div class="tk-row"><span class="tk-label">AI Engineering</span><span class="sticker k-collab">LLMs</span><span class="sticker k-collab">RAG</span><span class="sticker k-collab">LangGraph</span><span class="sticker k-collab">Hugging Face</span><span class="sticker k-collab">MCP</span></div>
-        <div class="tk-row"><span class="tk-label">Tools &amp; Cloud</span><span class="sticker k-tools">Docker</span><span class="sticker k-tools">AWS</span><span class="sticker k-tools">CI/CD</span><span class="sticker k-tools">Git</span></div>
+        <div class="tk-row"><span class="tk-label">Tools &amp; Cloud</span><span class="sticker k-tools">Docker</span><span class="sticker k-tools">AWS</span><span class="sticker k-tools">CI/CD</span><span class="sticker k-tools">Git</span><span class="sticker k-tools">Postman</span></div>
       </div>
       <div class="tk-foot">
         <p>Made a mess? That\'s the fun part.</p>

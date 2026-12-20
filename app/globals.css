@@ -1617,14 +1617,34 @@ button {
 /* Coding profiles */
 #contributions, #leetcode-section { padding-block: clamp(34px, 4vw, 60px); }
 #contributions .sec-head, #leetcode-section .sec-head { margin-bottom: 32px; }
+#github-profile {
+  --surface: #0e1521;
+  --line: #243954;
+  --chip: #182942;
+  --muted: #aec3db;
+  --accent: #81c5ff;
+  --empty: #202e40;
+  --low: #1d467e;
+  --medium: #2069bd;
+  --high: #3799f5;
+}
+#leetcode-profile {
+  --surface: #0c1915;
+  --line: #224537;
+  --chip: #153126;
+  --muted: #aecdbf;
+  --accent: #70e79f;
+  --empty: #20332c;
+  --low: #105638;
+  --medium: #14834d;
+  --high: #2cba6b;
+}
 .activity {
   padding: clamp(18px, 3vw, 38px);
-  color: #beb8c7;
+  color: var(--muted);
   font-size: 15px;
   line-height: 1.4;
   font-variant-numeric: tabular-nums;
-  --red: #ff6868;
-  --chip: #211e26;
 }
 .activity-header, .activity-stats, .activity-toolbar, .activity-footer,
 .activity-header a, .activity-badges, .activity-scale, .activity-toolbar label {
@@ -1633,11 +1653,13 @@ button {
   gap: 12px;
 }
 .activity-header, .activity-stats { padding-bottom: 24px; border-bottom: 1px solid var(--line); }
-.activity-header > svg, .activity-badges b { color: var(--red); }
+.activity-header > svg, .activity-badges b, .activity-toolbar svg,
+.activity-stats strong, .activity-status button { color: var(--accent); }
+.activity :focus-visible { outline-color: var(--accent); }
 .activity-header h3 { margin: 0; color: var(--fg); font-size: 23px; line-height: 1.25; }
 .activity-header a {
   margin-left: auto;
-  background: var(--fg);
+  background: var(--accent);
   color: var(--bg);
   padding: 11px 18px;
   border-radius: 99px;
@@ -1646,12 +1668,11 @@ button {
   gap: 8px;
   white-space: nowrap;
 }
-.activity-header a:hover { background: #ffdada; }
+.activity-header a:hover { filter: brightness(1.12); }
 .activity-stats, .activity-toolbar, .activity-footer { justify-content: space-between; }
 .activity-stats { padding-top: 24px; }
 .activity-stats strong {
   display: block;
-  color: var(--fg);
   font-size: clamp(26px, 3vw, 36px);
   line-height: 1.15;
   margin-bottom: 4px;
@@ -1677,7 +1698,7 @@ button {
 }
 .activity-toolbar svg { position: absolute; left: 12px; pointer-events: none; }
 .activity-toolbar svg:last-child { left: auto; right: 10px; }
-.activity-scroll { overflow-x: auto; scrollbar-width: thin; scrollbar-color: #514853 transparent; }
+.activity-scroll { overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--low) transparent; }
 .activity-grid {
   display: grid;
   min-width: 790px;
@@ -1689,7 +1710,7 @@ button {
   padding-block: 2px;
 }
 .activity-day, .activity-scale i {
-  background: #2a272f;
+  background: var(--empty);
   border: 0;
   border-radius: 3px;
   padding: 0;
@@ -1697,10 +1718,10 @@ button {
   width: 100%;
   cursor: pointer;
 }
-.activity [data-level="1"] { background: #601c20; }
-.activity [data-level="2"] { background: #982329; }
-.activity [data-level="3"] { background: #d23539; }
-.activity [data-level="4"] { background: #ff5959; }
+.activity [data-level="1"] { background: var(--low); }
+.activity [data-level="2"] { background: var(--medium); }
+.activity [data-level="3"] { background: var(--high); }
+.activity [data-level="4"] { background: var(--accent); }
 .activity-day:hover, .activity-day:focus-visible { outline: 2px solid white; outline-offset: -1px; }
 .activity-footer { margin-top: 16px; flex-wrap: wrap; }
 .activity-scale { gap: 5px; }

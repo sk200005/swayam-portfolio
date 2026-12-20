@@ -259,8 +259,41 @@ button {
   letter-spacing: -0.01em;
   text-transform: uppercase;
 }
-.name span {
+.name-line {
   display: block;
+  white-space: nowrap;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .name-line > span {
+    position: relative;
+    --typed-at: calc(180ms + var(--step) * 110ms);
+    animation: type-letter 110ms steps(1, end) var(--typed-at) backwards;
+  }
+  .name-line > span::after {
+    content: "";
+    position: absolute;
+    left: 100%;
+    top: 22%;
+    height: 56%;
+    width: 0.035em;
+    background: var(--blue);
+    opacity: 0;
+    animation: type-caret 110ms steps(1, end) calc(var(--typed-at) + 110ms);
+  }
+  .name-line:first-child > span:last-child::after {
+    animation-duration: 220ms;
+  }
+  .name-line:last-child > span:last-child::after {
+    animation-duration: 360ms;
+  }
+}
+@keyframes type-letter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes type-caret {
+  from { opacity: 1; }
+  to { opacity: 0; }
 }
 
 .sel {

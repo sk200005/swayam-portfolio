@@ -7,11 +7,18 @@ const dateLabel = new Intl.DateTimeFormat('en-US', { dateStyle: 'medium', timeZo
 const monthLabel = new Intl.DateTimeFormat('en-US', { month: 'short', timeZone: 'UTC' })
 
 function summarize({ start, end, calendar }) {
+  const first = Date.parse(start)
+  const last = Date.parse(end)
+  if (!Number.isFinite(first) || !Number.isFinite(last) || last < first ||
+      last - first > 365 * day || !calendar || typeof calendar !== 'object') {
+    throw new Error('Invalid activity calendar')
+  }
   const days = []
   let total = 0, active = 0, streak = 0, longest = 0, peak = 0, weekend = 0
-  for (let time = Date.parse(start); time <= Date.parse(end); time += day) {
+  for (let time = first; time <= last; time += day) {
     const date = new Date(time)
-    const count = calendar[date.toISOString().slice(0, 10)] || 0
+    const count = calendar[date.toISOString().slice(0, 10)] ?? 0
+    if (!Number.isSafeInteger(count) || count < 0) throw new Error('Invalid activity count')
     days.push({ date, count })
     total += count
     if (count) active++
@@ -76,15 +83,24 @@ function Profile({ name, username, url, endpoint, firstYear }) {
     const request = new AbortController()
     setFailed(false)
     setStats(null)
-    fetch('/api/' + endpoint + (year ? '?year=' + year : ''), { signal: request.signal })
+    // Older cached responses lack the date range required by the heatmap.
+    const query = new URLSearchParams({ v: '3' })
+    if (year) query.set('year', year)
+    fetch('/api/' + endpoint + '?' + query, { signal: request.signal, cache: 'no-cache' })
       .then(response => {
         if (!response.ok) throw new Error()
         return response.json()
       })
-      .then(data => setStats({ ...summarize(data), solved: data.solved, updated: data.updated }))
+      .then(data => {
+        if (request.signal.aborted) return
+        if (!github && !['total', 'easy', 'medium', 'hard'].every(key => Number.isSafeInteger(data.solved?.[key]))) {
+          throw new Error('Invalid LeetCode totals')
+        }
+        setStats({ ...summarize(data), solved: data.solved, updated: String(data.updated ?? data.end) })
+      })
       .catch(() => { if (!request.signal.aborted) setFailed(true) })
     return () => request.abort()
-  }, [endpoint, year, retry])
+  }, [endpoint, github, year, retry])
 
   const metrics = [
     [github ? 'Contributions' : 'Problems solved', github ? stats?.total : stats?.solved.total],
@@ -118,7 +134,7 @@ function Profile({ name, username, url, endpoint, firstYear }) {
         </select><ChevronDown size={16} />
       </label>
     </div>
-    {stats ? <Heatmap days={stats.days} unit={github ? 'contribution' : 'submission'} /> :
+    {stats ? <Heatmap key={year} days={stats.days} unit={github ? 'contribution' : 'submission'} /> :
       <div className="activity-status" role="status">{failed ? <>Activity unavailable. <button onClick={() => setRetry(retry + 1)}>Retry</button></> : 'Loading activity…'}</div>}
   </article>
 }

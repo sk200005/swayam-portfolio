@@ -1618,26 +1618,24 @@ button {
 #contributions, #leetcode-section { padding-block: clamp(34px, 4vw, 60px); }
 #contributions .sec-head, #leetcode-section .sec-head { margin-bottom: 32px; }
 #github-profile {
-  --surface: #0e1521;
-  --line: #243954;
-  --chip: #182942;
-  --muted: #aec3db;
-  --accent: #81c5ff;
-  --empty: #202e40;
-  --low: #1d467e;
-  --medium: #2069bd;
-  --high: #3799f5;
+  --surface: #17191e;
+  --line: #303744;
+  --chip: #212835;
+  --muted: #b7c2d1;
+  --accent: #8ccaff;
+  --low: #094f9c;
+  --medium: #137cdb;
+  --high: #38a6ff;
 }
 #leetcode-profile {
-  --surface: #0c1915;
-  --line: #224537;
-  --chip: #153126;
-  --muted: #aecdbf;
-  --accent: #70e79f;
-  --empty: #20332c;
-  --low: #105638;
-  --medium: #14834d;
-  --high: #2cba6b;
+  --surface: #171b18;
+  --line: #303d34;
+  --chip: #212d25;
+  --muted: #b9c8bd;
+  --accent: #7fe18b;
+  --low: #036621;
+  --medium: #109933;
+  --high: #2ac245;
 }
 .activity {
   padding: clamp(18px, 3vw, 38px);
@@ -1710,7 +1708,7 @@ button {
   padding-block: 2px;
 }
 .activity-day, .activity-scale i {
-  background: var(--empty);
+  background: #393939;
   border: 0;
   border-radius: 3px;
   padding: 0;

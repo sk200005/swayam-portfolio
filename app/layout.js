@@ -1,4 +1,6 @@
 import './globals.css'
+import { Analytics } from '@vercel/analytics/next'
+import ReplayConsent from './ReplayConsent'
 
 export const metadata = {
   title: 'Swayam Korde',
@@ -23,7 +25,11 @@ export const viewport = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+        <ReplayConsent />
+      </body>
     </html>
   )
 }

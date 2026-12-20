@@ -117,7 +117,7 @@ function Profile({ name, username, url, endpoint, firstYear }) {
           <path d="M15 2 5 12q-2 2 0 4l5 5q3 2.5 6 0l2-2M9 8q4-4 8 0l1 1M12 14h9"/>
         </svg>}
       <div><h3>{name}</h3>{username}</div>
-      <a href={url} target="_blank" rel="noopener" aria-label={'View ' + name + ' profile'}>View Profile <ArrowUpRight size={16} /></a>
+      <a data-activity={github ? 'github_profile' : 'leetcode_profile'} href={url} target="_blank" rel="noopener" aria-label={'View ' + name + ' profile'}>View Profile <ArrowUpRight size={16} /></a>
     </div>
     <div className="activity-stats">
       {metrics.map(([label, value]) => <div key={label}><strong>{value ?? '—'}</strong>{label}</div>)}

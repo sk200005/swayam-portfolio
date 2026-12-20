@@ -43,7 +43,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
       <p class="lede"> <strong> <span class="highlight">Building intelligent systems & real-world products.</span> </strong> I build scalable software, from AI agents and RAG pipelines to full-stack applications.</p>
       <div class="cta">
         <a class="btn btn-ink" href="#work">See what I\'ve built</a>
-        <a class="btn btn-ghost" href="https://drive.google.com/file/d/1VRdiB_rGLeObQHelJtdHvvYKEpeDuPhI/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
+        <a class="btn btn-ghost" data-activity="resume_click" href="https://drive.google.com/file/d/1VRdiB_rGLeObQHelJtdHvvYKEpeDuPhI/view?usp=sharing" target="_blank" rel="noopener">Resume</a>
         <button class="btn btn-ghost" type="button" data-copy>Copy my email</button>
       </div>
     </div>
@@ -108,7 +108,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
       <div class="stack">
 
         <article class="proj t-blue" style="--i:0" id="p-insightnews">
-          <a class="tab" href="#p-insightnews">AI News Platform</a>
+          <a class="tab" data-activity="insightnews_open" href="#p-insightnews">AI News Platform</a>
           <div class="proj-body">
             <div>
               <h3>Insight News</h3>
@@ -117,8 +117,8 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
               <p class="learn">Built multi-stage data pipelines, integrated ML and LLM services, implemented automated fact-checking, deployed microservices on AWS and Hugging Face, and configured CI/CD automation.</p>
               <ul class="tools" aria-label="Built with"><li>React.js</li><li>Node.js</li><li>FastAPI</li><li>Python</li><li>MongoDB</li><li>LLM</li><li>Hugging Face</li><li>AWS EC2</li></ul>
               <div class="links">
-                <a class="btn solid" href="https://insight-news-eight.vercel.app/" target="_blank" rel="noopener">Visit live site</a>
-                <a class="btn line" href="https://github.com/sk200005/Insight-News" target="_blank" rel="noopener">View code</a>
+                <a class="btn solid" data-activity="insightnews_live" href="https://insight-news-eight.vercel.app/" target="_blank" rel="noopener">Visit live site</a>
+                <a class="btn line" data-activity="insightnews_code" href="https://github.com/sk200005/Insight-News" target="_blank" rel="noopener">View code</a>
               </div>
             </div>
             <figure class="shot"><span class="tape" aria-hidden="true"></span><img src="/Insight.png" alt="Insight News Screenshot" ></figure>
@@ -126,7 +126,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
         </article>
 
         <article class="proj t-grape" style="--i:1" id="p-truethread">
-          <a class="tab" href="#p-truethread">AI Research System</a>
+          <a class="tab" data-activity="truethread_open" href="#p-truethread">AI Research System</a>
           <div class="proj-body">
             <div>
               <h3>TrueThread</h3>
@@ -135,7 +135,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
               <p class="learn">Built microservices, asynchronous job queues, LangGraph agent workflows, RAG pipelines, and fault-tolerant data-processing systems using parallel execution and real-time SSE communication.</p>
               <ul class="tools" aria-label="Built with"><li>React.js</li><li>Node.js</li><li>FastAPI</li><li>PostgreSQL</li><li>Redis</li><li>LangGraph</li><li>Groq/Llama</li><li>Docker</li></ul>
               <div class="links">
-                <a class="btn line" href="https://github.com/sk200005/TrueThread" target="_blank" rel="noopener">View code</a>
+                <a class="btn line" data-activity="truethread_code" href="https://github.com/sk200005/TrueThread" target="_blank" rel="noopener">View code</a>
               </div>
             </div>
             <figure class="shot"><span class="tape" aria-hidden="true"></span><img src="/TrueThread.png" alt="TrueThread Screenshot" ></figure>
@@ -143,7 +143,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
         </article>
 
         <article class="proj t-butter" style="--i:2" id="p-gradex">
-          <a class="tab" href="#p-gradex">Academic Systems</a>
+          <a class="tab" data-activity="gradex_open" href="#p-gradex">Academic Systems</a>
           <div class="proj-body">
             <div>
               <h3>GradeX</h3>
@@ -152,7 +152,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
               <p class="learn">Designed REST APIs and MVC architecture, implemented role-based authentication, built a Star Schema warehouse, and developed data-mining workflows for academic performance analytics.</p>
               <ul class="tools" aria-label="Built with"><li>Node.js</li><li>Express.js</li><li>MongoDB</li><li>SQL</li><li>REST APIs</li><li>Data Warehousing</li></ul>
               <div class="links">
-                <a class="btn line" href="https://github.com/sk200005/GradeX" target="_blank" rel="noopener">View code</a>
+                <a class="btn line" data-activity="gradex_code" href="https://github.com/sk200005/GradeX" target="_blank" rel="noopener">View code</a>
               </div>
             </div>
             <figure class="shot"><span class="tape" aria-hidden="true"></span><img src="/GradeX.png" alt="GradeX Screenshot" ></figure>
@@ -160,7 +160,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
         </article>
 
         <article class="proj t-mint" style="--i:3" id="p-freelance">
-          <a class="tab" href="#p-freelance">Freelance Development</a>
+          <a class="tab" data-activity="freelance_open" href="#p-freelance">Freelance Development</a>
           <div class="proj-body">
             <div>
               <h3>Let's Build Your Idea</h3>
@@ -169,8 +169,8 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
               <p class="learn">Working directly with clients taught me to translate business requirements into practical designs, communicate clearly, manage the development lifecycle, and deliver production-ready solutions.</p>
               <ul class="tools" aria-label="Services"><li>React.js</li><li>Next.js</li><li>Tailwind CSS</li><li>Responsive Design</li><li>API Integration</li><li>Deployment</li></ul>
               <div class="links">
-                <a class="btn solid" href="#contact">Have a project in mind? Let's work together &rarr;</a>
-                <a class="btn line" href="https://scholars-hub-zeta.vercel.app/" target="_blank" rel="noopener">View Client Website &rarr;</a>
+                <a class="btn solid" data-activity="freelance_contact" href="#contact">Have a project in mind? Let's work together &rarr;</a>
+                <a class="btn line" data-activity="freelance_live" href="https://scholars-hub-zeta.vercel.app/" target="_blank" rel="noopener">View Client Website &rarr;</a>
               </div>
             </div>
             <figure class="shot"><span class="tape" aria-hidden="true"></span><img src="/FreeLance.png" alt="Freelance Project Screenshot" ></figure>
@@ -245,13 +245,13 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
         <p class="contact-copy">Got a project in mind, want to collaborate, or just want to connect? Leave a note and it lands straight in my inbox.</p>
         <ul class="handles">
           <li><a href="mailto:swayamkorde2005@gmail.com"><span>Email</span><span>swayamkorde2005@gmail.com</span></a></li>
-          <li><a href="https://github.com/sk200005" target="_blank" rel="noopener"><span>GitHub</span><span>github.com/sk200005</span></a></li>
+          <li><a data-activity="github_profile" href="https://github.com/sk200005" target="_blank" rel="noopener"><span>GitHub</span><span>github.com/sk200005</span></a></li>
           <li><a href="https://www.linkedin.com/in/swayam-korde-7b76bb285/" target="_blank" rel="noopener"><span>LinkedIn</span><span>in/swayam-korde-7b76bb285</span></a></li>
-          <li><a href="https://leetcode.com/u/Swayam2026/" target="_blank" rel="noopener"><span>LeetCode</span><span>leetcode.com/u/Swayam2026</span></a></li>
+          <li><a data-activity="leetcode_profile" href="https://leetcode.com/u/Swayam2026/" target="_blank" rel="noopener"><span>LeetCode</span><span>leetcode.com/u/Swayam2026</span></a></li>
         </ul>
       </div>
 
-      <div class="thread">
+      <div class="thread" data-clarity-mask="true">
         <span class="pin-comment" aria-hidden="true">S</span>
         <div class="msg">
           <div style="padding-left:18px"><b>Swayam</b><time>pinned</time>
@@ -274,6 +274,7 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
 
     <div class="foot">
       <span class="sign" aria-hidden="true">SWAYAM</span>
+      <button type="button" id="privacy-settings" hidden>Privacy settings</button>
       
     </div>
   </div>

@@ -1783,3 +1783,42 @@ button {
   .activity-badges span { flex: 1; text-align: center; }
   .activity-badges b { display: block; }
 }
+
+#privacy-settings {
+  border: 0;
+  background: transparent;
+  color: var(--fg-soft);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.replay-consent {
+  position: fixed;
+  z-index: 90;
+  right: 16px;
+  bottom: 16px;
+  width: min(390px, 100% - 32px);
+  max-height: calc(100dvh - 32px);
+  overflow: auto;
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: 0 8px 32px #0006;
+}
+.replay-consent p {
+  color: var(--fg-soft);
+  font-size: 14px;
+  margin: 6px 0 16px;
+}
+.replay-consent div { display: flex; gap: 10px; }
+.replay-consent button {
+  flex: 1;
+  border: 1px solid var(--lav);
+  border-radius: 24px;
+  padding: 8px;
+  background: transparent;
+  cursor: pointer;
+  font-size: 15px;
+}
+.replay-consent button:hover { background: var(--lav); color: var(--ink); }

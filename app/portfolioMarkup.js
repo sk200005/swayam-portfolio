@@ -69,20 +69,20 @@ export const MARKUP = `<canvas id="bgfx" aria-hidden="true"></canvas>
           <span class="tape" aria-hidden="true"></span>
           <h3>What I care about</h3>
           <ul>
-            <li>Building AI-powered products</li>
+            <li>Building reliable AI-powered systems</li>
             <li>Scalable backend architecture</li>
-            <li>Real-time & data-driven systems</li>
-            <li>Reliable engineering & automation</li>
+            <li>Real-time & data-driven systems with automation</li>
             <li>Turning complex problems into simple products</li>
           </ul>
         </div>
         <div class="chips">
-          <span class="chip">Scitech National Hackathon 2023 Top 10</span>
+          <span class="chip">Scitech National Hackathon 2023 Semifinalist</span>
           <span class="chip">400+ DSA Problems Solved</span>
           <div style="width: 100%; height: 0; margin: 0;"></div>
-          <span class="chip">Agentic AI</span>
-          <span class="chip">LLM </span>
-          <span class="chip">RAG</span>
+          <span class="chip">Generative AI </span>
+          <span class="chip">Agentic AI Systems</span>
+          <span class="chip">Advance RAG</span>
+          
         </div>
       </div>
     </div>
